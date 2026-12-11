@@ -1,0 +1,9 @@
+{
+  "projectId": "72576845",
+  "functions": {
+    "cnpj-lookup": {
+      "hasChanged": false,
+      "hash": "b060792a0e159a61a8021a6b34c29279a974017af5e9cead08e8464eee135719"
+    }
+  }
+}
